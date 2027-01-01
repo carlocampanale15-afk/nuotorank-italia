@@ -1,4 +1,3 @@
-
 name: Aggiornamento graduatorie FIN
 
 on:
@@ -35,4 +34,5 @@ jobs:
           git add data/source-map.json
           git diff --cached --quiet || git commit -m "Analisi fonti FIN"
           git push
+  
 
