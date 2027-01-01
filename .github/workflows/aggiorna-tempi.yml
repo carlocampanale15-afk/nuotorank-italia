@@ -1,3 +1,4 @@
+
 name: Aggiornamento graduatorie FIN
 
 on:
@@ -11,19 +12,27 @@ permissions:
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
+
     steps:
       - name: Scarica repository
         uses: actions/checkout@v4
 
-      - name: Aggiorna database
-        run: |
-          echo "Importazione FIN da configurare"
-          python -c "import json; print(json.load(open('data/rankings.json')))"
+      - name: Configura Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
-      - name: Salva aggiornamenti
+      - name: Installa librerie
+        run: pip install requests beautifulsoup4
+
+      - name: Analizza fonti FIN
+        run: python discover_fin.py
+
+      - name: Salva risultati analisi
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/rankings.json
-          git diff --cached --quiet || git commit -m "Aggiornamento graduatorie"
+          git add data/source-map.json
+          git diff --cached --quiet || git commit -m "Analisi fonti FIN"
           git push
+
