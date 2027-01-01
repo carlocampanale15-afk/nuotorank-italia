@@ -29,7 +29,10 @@ jobs:
 
       - name: Analizza fonti FIN
         run: python discover_fin.py
-
+        
+      - name: Importa classifiche FIN
+        run: python import_fin.py
+        
       - name: Controlla file generato
         run: test -f data/source-map.json
 
