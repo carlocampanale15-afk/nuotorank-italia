@@ -1,0 +1,29 @@
+name: Aggiornamento graduatorie FIN
+
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica repository
+        uses: actions/checkout@v4
+
+      - name: Aggiorna database
+        run: |
+          echo "Importazione FIN da configurare"
+          python -c "import json; print(json.load(open('data/rankings.json')))"
+
+      - name: Salva aggiornamenti
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/rankings.json
+          git diff --cached --quiet || git commit -m "Aggiornamento graduatorie"
+          git push
