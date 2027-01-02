@@ -1,6 +1,720 @@
 {
   "project": "NuotoRank Italia",
-  "generated_at": null,
-  "purpose": "Ricognizione tecnica delle fonti FIN",
-  "sources": []
+  "generated_at": "2027-01-02T05:51:49.514369+00:00",
+  "purpose": "Ricognizione tecnica delle fonti. Non contiene tempi gara.",
+  "sources": [
+    {
+      "id": "fin_graduatorie_stagionali",
+      "kind": "national_rankings",
+      "url": "https://www.federnuoto.it/home/nuoto/graduatorie-stagione-2026-2027.html",
+      "checked_at": "2027-01-02T05:51:41.362794+00:00",
+      "ok": true,
+      "http_status": 200,
+      "final_url": "https://www.federnuoto.it/home/nuoto/graduatorie-stagione-2026-2027.html",
+      "content_type": "text/html; charset=utf-8",
+      "title": "Graduatorie Stagione 2026-2027",
+      "forms": [
+        {
+          "method": "GET",
+          "action": "https://www.federnuoto.it/cerca.html",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "q",
+              "id": "mod-finder-searchword238",
+              "value": "",
+              "text": ""
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "name": "",
+              "id": "",
+              "value": "",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "method": "GET",
+          "action": "https://www.federnuoto.it/cerca.html",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "q",
+              "id": "mod-finder-searchword238",
+              "value": "",
+              "text": ""
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "name": "",
+              "id": "",
+              "value": "",
+              "text": ""
+            }
+          ]
+        }
+      ],
+      "scripts": [
+        "https://cs.iubenda.com/autoblocking/3388005.js",
+        "https://cdn.iubenda.com/cs/iubenda_cs.js",
+        "https://www.federnuoto.it/templates/ifrit/js/app.js",
+        "https://www.federnuoto.it/templates/ifrit/js/vendor/jquery-ui.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/jquery.inputmask.bundle.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/svi.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/settebello.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/impianti.js",
+        "https://maps.googleapis.com/maps/api/js?key=AIzaSyAV_5FyDdfaM3E3YMD0_AGkzgIU0NNjI7A&libraries=places,marker&callback=initMap",
+        "https://www.federnuoto.it/templates/ifrit/svi/override.js"
+      ],
+      "relevant_links": [
+        {
+          "text": "Startlists e Risultati",
+          "url": "https://www.federnuoto.it/home/federazione/parigi-2026/parigi-2026-startlists-e-risultati.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/nuoto/risultati-e-classifiche-nuoto.html"
+        },
+        {
+          "text": "Graduatorie",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie.html"
+        },
+        {
+          "text": "Graduatorie Stagione 2026-2027",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie-stagione-2026-2027.html"
+        },
+        {
+          "text": "CoMeN Cup",
+          "url": "https://www.federnuoto.it/home/pallanuoto/risultati-comen.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/tuffi/risultati-e-classifiche-tuffi.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/sincro/risultati-e-classifiche-sincro.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/fondo/risultati-e-classifiche-fondo.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/salvamento/risultati-e-classifiche-salvamento.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/master/risultati-e-classifiche-master.html"
+        },
+        {
+          "text": "Graduatorie",
+          "url": "https://www.federnuoto.it/home/master/graduatorie.html"
+        },
+        {
+          "text": "Ricerca Scuole Nuoto",
+          "url": "https://www.federnuoto.it/home/scuole-nuoto.html"
+        },
+        {
+          "text": "Risultati",
+          "url": "https://www.federnuoto.it/home/propaganda/risultati-propaganda.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/nuoto/risultati-e-classifiche-nuoto.html"
+        },
+        {
+          "text": "Graduatorie",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie.html"
+        },
+        {
+          "text": "Graduatorie Stagione 2026-2027",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie-stagione-2026-2027.html"
+        },
+        {
+          "text": "Rivedi le tue scelte sui cookies",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie-stagione-2026-2027.html"
+        }
+      ],
+      "table_count": 0,
+      "table_row_counts": [],
+      "page_text_sample": "Graduatorie Stagione 2026-2027 Federazione Nuoto Pallanuoto Tuffi Artistico Fondo Salvamento Master Discipline Federazione Parigi 2026 La squadra italiana Azzurri in gara Startlists e Risultati Medagliere Medaglie del nuoto per gara La Federazione Chi Siamo La Storia Struttura Norme e documenti Bilanci FIN: Bandi di gara FIN: Convenzioni Enti Sport e Salute: Bandi e Avvisi Sport e Salute: Convenzioni per ASD/SSD Antidoping Giustizia Settore Impianti Il Settore Impianti La Piscina Normative Omologazione Finanziamenti Aggiornamenti Assicurazione Comitati Regionali Società Sportive Privacy Qualità Sostenibilità Modello Organizzativo 231 Safeguarding Rules News Flash News Europei a modo Mei Nuoto Eventi attività agonistica Calendario nazionale 2026-2027 2025-2026 2024-2025 2023-2024 2022-2023 2021-2022 2020-2021 2019-2020 2018-2019 Norme e documenti Risultati e Classifiche Graduatorie Graduatorie Stagione 2026-2027 Azzurri Records Vasca 25m Vasca 50m News Flash News Pallanuoto Norme e docu",
+      "notes": "Nessuna tabella HTML statica rilevata: i risultati potrebbero essere caricati dopo la richiesta del browser."
+    },
+    {
+      "id": "fin_graduatorie_assolute",
+      "kind": "national_all_time_rankings",
+      "url": "https://www.federnuoto.it/home/nuoto/graduatorie.html",
+      "checked_at": "2027-01-02T05:51:43.723408+00:00",
+      "ok": true,
+      "http_status": 200,
+      "final_url": "https://www.federnuoto.it/home/nuoto/graduatorie.html",
+      "content_type": "text/html; charset=utf-8",
+      "title": "Graduatorie",
+      "forms": [
+        {
+          "method": "GET",
+          "action": "https://www.federnuoto.it/cerca.html",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "q",
+              "id": "mod-finder-searchword238",
+              "value": "",
+              "text": ""
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "name": "",
+              "id": "",
+              "value": "",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "method": "GET",
+          "action": "https://www.federnuoto.it/cerca.html",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "q",
+              "id": "mod-finder-searchword238",
+              "value": "",
+              "text": ""
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "name": "",
+              "id": "",
+              "value": "",
+              "text": ""
+            }
+          ]
+        }
+      ],
+      "scripts": [
+        "https://cs.iubenda.com/autoblocking/3388005.js",
+        "https://cdn.iubenda.com/cs/iubenda_cs.js",
+        "https://www.federnuoto.it/templates/ifrit/js/app.js",
+        "https://www.federnuoto.it/templates/ifrit/js/vendor/jquery-ui.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/jquery.inputmask.bundle.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/svi.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/settebello.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/impianti.js",
+        "https://maps.googleapis.com/maps/api/js?key=AIzaSyAV_5FyDdfaM3E3YMD0_AGkzgIU0NNjI7A&libraries=places,marker&callback=initMap",
+        "https://www.federnuoto.it/templates/ifrit/svi/override.js"
+      ],
+      "relevant_links": [
+        {
+          "text": "Startlists e Risultati",
+          "url": "https://www.federnuoto.it/home/federazione/parigi-2026/parigi-2026-startlists-e-risultati.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/nuoto/risultati-e-classifiche-nuoto.html"
+        },
+        {
+          "text": "Graduatorie",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie.html"
+        },
+        {
+          "text": "Graduatorie Stagione 2026-2027",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie-stagione-2026-2027.html"
+        },
+        {
+          "text": "CoMeN Cup",
+          "url": "https://www.federnuoto.it/home/pallanuoto/risultati-comen.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/tuffi/risultati-e-classifiche-tuffi.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/sincro/risultati-e-classifiche-sincro.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/fondo/risultati-e-classifiche-fondo.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/salvamento/risultati-e-classifiche-salvamento.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/master/risultati-e-classifiche-master.html"
+        },
+        {
+          "text": "Graduatorie",
+          "url": "https://www.federnuoto.it/home/master/graduatorie.html"
+        },
+        {
+          "text": "Ricerca Scuole Nuoto",
+          "url": "https://www.federnuoto.it/home/scuole-nuoto.html"
+        },
+        {
+          "text": "Risultati",
+          "url": "https://www.federnuoto.it/home/propaganda/risultati-propaganda.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/nuoto/risultati-e-classifiche-nuoto.html"
+        },
+        {
+          "text": "Graduatorie",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie.html"
+        },
+        {
+          "text": "Graduatorie Stagione 2026-2027",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie-stagione-2026-2027.html"
+        },
+        {
+          "text": "graduatorie@federnuoto.it",
+          "url": "mailto:graduatorie@federnuoto.it"
+        },
+        {
+          "text": "Rivedi le tue scelte sui cookies",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie.html"
+        }
+      ],
+      "table_count": 0,
+      "table_row_counts": [],
+      "page_text_sample": "Graduatorie Federazione Nuoto Pallanuoto Tuffi Artistico Fondo Salvamento Master Discipline Federazione Parigi 2026 La squadra italiana Azzurri in gara Startlists e Risultati Medagliere Medaglie del nuoto per gara La Federazione Chi Siamo La Storia Struttura Norme e documenti Bilanci FIN: Bandi di gara FIN: Convenzioni Enti Sport e Salute: Bandi e Avvisi Sport e Salute: Convenzioni per ASD/SSD Antidoping Giustizia Settore Impianti Il Settore Impianti La Piscina Normative Omologazione Finanziamenti Aggiornamenti Assicurazione Comitati Regionali Società Sportive Privacy Qualità Sostenibilità Modello Organizzativo 231 Safeguarding Rules News Flash News Europei a modo Mei Nuoto Eventi attività agonistica Calendario nazionale 2026-2027 2025-2026 2024-2025 2023-2024 2022-2023 2021-2022 2020-2021 2019-2020 2018-2019 Norme e documenti Risultati e Classifiche Graduatorie Graduatorie Stagione 2026-2027 Azzurri Records Vasca 25m Vasca 50m News Flash News Pallanuoto Norme e documenti Le Nazionali ",
+      "notes": "Nessuna tabella HTML statica rilevata: i risultati potrebbero essere caricati dopo la richiesta del browser."
+    },
+    {
+      "id": "fin_risultati_classifiche",
+      "kind": "national_meet_results",
+      "url": "https://www.federnuoto.it/home/nuoto/risultati-e-classifiche-nuoto.html",
+      "checked_at": "2027-01-02T05:51:45.864308+00:00",
+      "ok": true,
+      "http_status": 200,
+      "final_url": "https://www.federnuoto.it/home/nuoto/risultati-e-classifiche-nuoto.html",
+      "content_type": "text/html; charset=utf-8",
+      "title": "Federazione Italiana Nuoto - Risultati e classifiche",
+      "forms": [
+        {
+          "method": "GET",
+          "action": "https://www.federnuoto.it/cerca.html",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "q",
+              "id": "mod-finder-searchword238",
+              "value": "",
+              "text": ""
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "name": "",
+              "id": "",
+              "value": "",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "method": "GET",
+          "action": "https://www.federnuoto.it/cerca.html",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "q",
+              "id": "mod-finder-searchword238",
+              "value": "",
+              "text": ""
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "name": "",
+              "id": "",
+              "value": "",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "method": "GET",
+          "action": "https://www.federnuoto.it/home/nuoto/risultati-e-classifiche-nuoto.html",
+          "fields": []
+        }
+      ],
+      "scripts": [
+        "https://cs.iubenda.com/autoblocking/3388005.js",
+        "https://cdn.iubenda.com/cs/iubenda_cs.js",
+        "https://www.federnuoto.it/media/jui/js/jquery.min.js?56c8aa8e67d55ef1533ea5cd8f4a9886",
+        "https://www.federnuoto.it/media/jui/js/jquery-noconflict.js?56c8aa8e67d55ef1533ea5cd8f4a9886",
+        "https://www.federnuoto.it/media/jui/js/jquery-migrate.min.js?56c8aa8e67d55ef1533ea5cd8f4a9886",
+        "https://www.federnuoto.it/media/koowa/framework/js/koowa.kquery.js?426ac9e1",
+        "https://www.federnuoto.it/media/koowa/framework/js/min/modernizr.js?426ac9e1",
+        "https://www.federnuoto.it/media/koowa/framework/js/min/kui-initialize.js?426ac9e1",
+        "https://www.federnuoto.it/media/koowa/framework/js/min/koowa.js?426ac9e1",
+        "https://www.federnuoto.it/media/koowa/framework/js/min/jquery.magnific-popup.js?426ac9e1",
+        "https://www.federnuoto.it/media/koowa/framework/js/min/koowa.tree.js?426ac9e1",
+        "https://www.federnuoto.it/media/com_docman/js/site/category.tree.js?04e0c297",
+        "https://www.federnuoto.it/media/com_docman/js/sidebar.js?04e0c297",
+        "https://www.federnuoto.it/plugins/system/akamaicdn/akamaicdn.js",
+        "https://www.federnuoto.it/media/jui/js/chosen.jquery.min.js?56c8aa8e67d55ef1533ea5cd8f4a9886",
+        "https://www.federnuoto.it/media/jui/js/bootstrap.min.js?56c8aa8e67d55ef1533ea5cd8f4a9886",
+        "https://www.federnuoto.it/media/jui/js/jquery.autocomplete.min.js?56c8aa8e67d55ef1533ea5cd8f4a9886",
+        "https://www.federnuoto.it/templates/ifrit/js/app.js",
+        "https://www.federnuoto.it/templates/ifrit/js/vendor/jquery-ui.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/jquery.inputmask.bundle.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/svi.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/settebello.js",
+        "https://www.federnuoto.it/templates/ifrit/svi/impianti.js",
+        "https://maps.googleapis.com/maps/api/js?key=AIzaSyAV_5FyDdfaM3E3YMD0_AGkzgIU0NNjI7A&libraries=places,marker&callback=initMap",
+        "https://www.federnuoto.it/templates/ifrit/svi/override.js"
+      ],
+      "relevant_links": [
+        {
+          "text": "Startlists e Risultati",
+          "url": "https://www.federnuoto.it/home/federazione/parigi-2026/parigi-2026-startlists-e-risultati.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/nuoto/risultati-e-classifiche-nuoto.html"
+        },
+        {
+          "text": "Graduatorie",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie.html"
+        },
+        {
+          "text": "Graduatorie Stagione 2026-2027",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie-stagione-2026-2027.html"
+        },
+        {
+          "text": "CoMeN Cup",
+          "url": "https://www.federnuoto.it/home/pallanuoto/risultati-comen.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/tuffi/risultati-e-classifiche-tuffi.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/sincro/risultati-e-classifiche-sincro.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/fondo/risultati-e-classifiche-fondo.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/salvamento/risultati-e-classifiche-salvamento.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/master/risultati-e-classifiche-master.html"
+        },
+        {
+          "text": "Graduatorie",
+          "url": "https://www.federnuoto.it/home/master/graduatorie.html"
+        },
+        {
+          "text": "Ricerca Scuole Nuoto",
+          "url": "https://www.federnuoto.it/home/scuole-nuoto.html"
+        },
+        {
+          "text": "Risultati",
+          "url": "https://www.federnuoto.it/home/propaganda/risultati-propaganda.html"
+        },
+        {
+          "text": "Risultati e Classifiche",
+          "url": "https://www.federnuoto.it/home/nuoto/risultati-e-classifiche-nuoto.html"
+        },
+        {
+          "text": "Graduatorie",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie.html"
+        },
+        {
+          "text": "Graduatorie Stagione 2026-2027",
+          "url": "https://www.federnuoto.it/home/nuoto/graduatorie-stagione-2026-2027.html"
+        },
+        {
+          "text": "Rivedi le tue scelte sui cookies",
+          "url": "https://www.federnuoto.it/home/nuoto/risultati-e-classifiche-nuoto.html"
+        }
+      ],
+      "table_count": 0,
+      "table_row_counts": [],
+      "page_text_sample": "Federazione Italiana Nuoto - Risultati e classifiche Federazione Nuoto Pallanuoto Tuffi Artistico Fondo Salvamento Master Discipline Federazione Parigi 2026 La squadra italiana Azzurri in gara Startlists e Risultati Medagliere Medaglie del nuoto per gara La Federazione Chi Siamo La Storia Struttura Norme e documenti Bilanci FIN: Bandi di gara FIN: Convenzioni Enti Sport e Salute: Bandi e Avvisi Sport e Salute: Convenzioni per ASD/SSD Antidoping Giustizia Settore Impianti Il Settore Impianti La Piscina Normative Omologazione Finanziamenti Aggiornamenti Assicurazione Comitati Regionali Società Sportive Privacy Qualità Sostenibilità Modello Organizzativo 231 Safeguarding Rules News Flash News Europei a modo Mei Nuoto Eventi attività agonistica Calendario nazionale 2026-2027 2025-2026 2024-2025 2023-2024 2022-2023 2021-2022 2020-2021 2019-2020 2018-2019 Norme e documenti Risultati e Classifiche Graduatorie Graduatorie Stagione 2026-2027 Azzurri Records Vasca 25m Vasca 50m News Flash News P",
+      "notes": "Nessuna tabella HTML statica rilevata: i risultati potrebbero essere caricati dopo la richiesta del browser."
+    },
+    {
+      "id": "fin_toscana_archivio",
+      "kind": "regional_archive",
+      "url": "https://www.federnuoto.toscana.it/Nuoto/Risu_StoricoRicercheForm.asp",
+      "checked_at": "2027-01-02T05:51:47.471088+00:00",
+      "ok": true,
+      "http_status": 200,
+      "final_url": "https://www.federnuoto.toscana.it/Nuoto/Risu_StoricoRicercheForm.asp",
+      "content_type": "text/html",
+      "title": "Comitato Regionale Toscano - Ricerche su storico secondo parametri impostati",
+      "forms": [
+        {
+          "method": "POST",
+          "action": "https://www.federnuoto.toscana.it/Nuoto/Risu_StoricoRicerchePag.asp",
+          "fields": [
+            {
+              "tag": "select",
+              "type": "",
+              "name": "categoria",
+              "id": "",
+              "value": "",
+              "text": "Esordienti B Esordienti A Ragazzi Junior Cadetti Seniores Tutte"
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "name": "sesso",
+              "id": "",
+              "value": "",
+              "text": "Mas+Fem Femmine Maschi"
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "name": "base",
+              "id": "",
+              "value": "",
+              "text": "25 m 50 m 25m/50m"
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "name": "luogo",
+              "id": "",
+              "value": "",
+              "text": "Tutte le sedi AVEZZANO BIBBIENA BOLZANO CALENZANO CERTALDO COLLEDIVALDELSA COLLE"
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "name": "mynroprova",
+              "id": "",
+              "value": "",
+              "text": "Tutte le prove 6^ TROFEO CITTA DI RIMINI (RIMINI) 2a CORRADO ROSSO SWIM CUP (LIV"
+            },
+            {
+              "tag": "input",
+              "type": "",
+              "name": "nome",
+              "id": "",
+              "value": "",
+              "text": ""
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "name": "codcy",
+              "id": "",
+              "value": "",
+              "text": "Tutte le Societa 259699 - 055 IL POLICENTRO SSD 996551 - ABC NUOTO PISA ASD 2455"
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "name": "stile",
+              "id": "",
+              "value": "",
+              "text": "Stile Libero Dorso Farfalla Rana Misti D1-Didattica 1 D2-Didattica 2 D3-Didattic"
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "name": "metri",
+              "id": "",
+              "value": "",
+              "text": "25m 50m 100m 200m 400m 800m 1500m 3000m 5000m Tutti"
+            },
+            {
+              "tag": "input",
+              "type": "radio",
+              "name": "ordine",
+              "id": "",
+              "value": "nome",
+              "text": ""
+            },
+            {
+              "tag": "input",
+              "type": "radio",
+              "name": "ordine",
+              "id": "",
+              "value": "societa",
+              "text": ""
+            },
+            {
+              "tag": "input",
+              "type": "radio",
+              "name": "ordine",
+              "id": "",
+              "value": "stile",
+              "text": ""
+            },
+            {
+              "tag": "input",
+              "type": "submit",
+              "name": "submit2",
+              "id": "",
+              "value": "Invia la ricerca",
+              "text": ""
+            }
+          ]
+        }
+      ],
+      "scripts": [
+        "https://www.federnuoto.toscana.it/Nuoto/stm31.js",
+        "https://www.federnuoto.toscana.it/Nuoto/Risu_MenuB.js"
+      ],
+      "relevant_links": [],
+      "table_count": 3,
+      "table_row_counts": [
+        1,
+        1,
+        14
+      ],
+      "page_text_sample": "Comitato Regionale Toscano - Ricerche su storico secondo parametri impostati Categoria: Esordienti B Esordienti A Ragazzi Junior Cadetti Seniores Tutte Sesso: Mas+Fem Femmine Maschi Base: 25 m 50 m 25m/50m Località: Tutte le sedi AVEZZANO BIBBIENA BOLZANO CALENZANO CERTALDO COLLEDIVALDELSA COLLEVALDELSA EMPOLI FERMO GENOVA LARCIANO LIVORNO LODI LUCCA PISA POZZUOLI RICCIONE RIMINI TAVARNUZZE TERNI Prova/manifestazione: Tutte le prove 6^ TROFEO CITTA DI RIMINI (RIMINI) 2a CORRADO ROSSO SWIM CUP (LIVORNO) 12^ TROFEO EXTREMO (COLLEVALDELSA) LII Trofeo Nico Sapio (GENOVA) 3 Milano Halloween Meeting (LODI) LII Trofeo Nico Sapio Esordienti A e Ragazzi (GENOVA) 1^ prova invernale Categoria (1^ parte) (TAVARNUZZE) 1^ prova invernale Categoria (1^ parte) (LIVORNO) 1^ prova invernale Categoria (1^ parte) (COLLEVALDELSA) 30 swimmeeting SUEDTIROL ALTO ADIGE (BOLZANO) 1^ prova invernale Esordienti A e B (1^ parte) (BIBBIENA) 1^ prova invernale Esordienti A e B (1^ parte) (COLLEDIVALDELSA) Campionato",
+      "notes": "La pagina contiene tabelle HTML; verificare se sono risultati completi."
+    },
+    {
+      "id": "fin_toscana_menu_storico",
+      "kind": "regional_archive_menu",
+      "url": "https://www.federnuoto.toscana.it/Nuoto/Sto_Menu.asp",
+      "checked_at": "2027-01-02T05:51:48.261491+00:00",
+      "ok": true,
+      "http_status": 200,
+      "final_url": "https://www.federnuoto.toscana.it/Nuoto/Sto_Menu.asp",
+      "content_type": "text/html",
+      "title": "Comitato Regionale Toscano - Gestione Storico risultati - scelta nome e lancio ricerca su DB",
+      "forms": [],
+      "scripts": [
+        "https://www.federnuoto.toscana.it/Nuoto/stm31.js",
+        "https://www.federnuoto.toscana.it/Nuoto/Sto_Menu.js"
+      ],
+      "relevant_links": [],
+      "table_count": 3,
+      "table_row_counts": [
+        1,
+        1,
+        12
+      ],
+      "page_text_sample": "Comitato Regionale Toscano - Gestione Storico risultati - scelta nome e lancio ricerca su DB Ricerche su storico risultati secondo un anno agonistico pre-impostato",
+      "notes": "La pagina contiene tabelle HTML; verificare se sono risultati completi."
+    },
+    {
+      "id": "fin_emilia_romagna",
+      "kind": "regional_portal",
+      "url": "https://www.finemiliaromagna.it/",
+      "checked_at": "2027-01-02T05:51:48.430817+00:00",
+      "ok": true,
+      "http_status": 200,
+      "final_url": "https://www.finemiliaromagna.it/",
+      "content_type": "text/html; charset=utf-8",
+      "title": "FIN Emilia Romagna - FIN Emilia Romagna",
+      "forms": [
+        {
+          "method": "POST",
+          "action": "https://www.finemiliaromagna.it/",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "__CMSCsrfToken",
+              "id": "__CMSCsrfToken",
+              "value": "2svdwrUqU1/VEMiNQCpZ6awAam+oRmhBhZXxyLvMLnvlK4lqCNoPDieuv9f8GxhJ7BKuC64+EnAeei9w",
+              "text": ""
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "__VIEWSTATE",
+              "id": "__VIEWSTATE",
+              "value": "o1VQVl18pbWE/Nwp3cnBBOPMi4gtjVmMbZJg61HjG9iNPm54OmRMlkvKdxn1y9+h44+i862qmP0uHxvd",
+              "text": ""
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "lng",
+              "id": "lng",
+              "value": "it-IT",
+              "text": ""
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "__VIEWSTATEGENERATOR",
+              "id": "__VIEWSTATEGENERATOR",
+              "value": "A5343185",
+              "text": ""
+            }
+          ]
+        }
+      ],
+      "scripts": [
+        "https://www.finemiliaromagna.it/ScriptResource.axd?d=NJmAwtEo3Ipnlaxl6CMhvsohL21z96GXcDa_tI6vWxR6ULupJL34K2lkcyScAs__UEqKaS_cAyXvyf7E2u6qRe0EkB87alQ6QIjPWYdpJ7K7g8XmRYEHsRK2O13irVXEMzJc54y_szSYJgZ0LR9rdo_b2c9_FK-Ie4D7LHli0dA1&t=ffffffffaac22c18",
+        "https://code.jquery.com/jquery-3.3.1.min.js",
+        "https://www.finemiliaromagna.it/js/bootstrap.min.js",
+        "https://www.finemiliaromagna.it/js/jquery.sticky.min.js",
+        "https://www.finemiliaromagna.it/js/jquery.hoverIntent.min.js",
+        "https://www.finemiliaromagna.it/js/jquery.marquee.min.js",
+        "https://www.finemiliaromagna.it/js/jquery.validate.min.js",
+        "https://www.finemiliaromagna.it/js/isotope.min.js",
+        "https://www.finemiliaromagna.it/js/resizesensor.min.js",
+        "https://www.finemiliaromagna.it/js/theia-sticky-sidebar.min.js",
+        "https://www.finemiliaromagna.it/js/jquery.zoom.min.js",
+        "https://www.finemiliaromagna.it/js/jquery.barrating.min.js",
+        "https://www.finemiliaromagna.it/js/jquery.countdown.min.js",
+        "https://www.finemiliaromagna.it/js/retina.min.js",
+        "https://www.finemiliaromagna.it/js/jquery.keep-ratio.js",
+        "https://www.finemiliaromagna.it/plugin/cycle-2/jquery.cycle2.min.js",
+        "https://www.finemiliaromagna.it/plugin/cycle-2/jquery.cycle2.carousel.min.js",
+        "https://www.finemiliaromagna.it/plugin/fancybox/jquery.fancybox.min.js",
+        "https://www.finemiliaromagna.it/js/main.js",
+        "https://www.finemiliaromagna.it/js/elogic.js"
+      ],
+      "relevant_links": [
+        {
+          "text": "21/12/2026 - NUOTO Risultati Coppa Brema 2026",
+          "url": "https://www.finemiliaromagna.it/NUOTO/Comunicati/Risultati-Coppa-Brema-2026.aspx"
+        },
+        {
+          "text": "Leggi tutto",
+          "url": "https://www.finemiliaromagna.it/NUOTO/News/Risultati-Coppa-di-Natale-13-dicembre-2026-Carpi.aspx"
+        },
+        {
+          "text": "16/12/2026",
+          "url": "https://www.finemiliaromagna.it/NUOTO/News/Risultati-Coppa-di-Natale-13-dicembre-2026-Carpi.aspx"
+        },
+        {
+          "text": "Risultati Coppa di Natale 13 dicembre 2026 Carpi",
+          "url": "https://www.finemiliaromagna.it/NUOTO/News/Risultati-Coppa-di-Natale-13-dicembre-2026-Carpi.aspx"
+        },
+        {
+          "text": "Archivio risultati.",
+          "url": "http://nuoto.ficr.it/"
+        }
+      ],
+      "table_count": 0,
+      "table_row_counts": [],
+      "page_text_sample": "FIN Emilia Romagna - FIN Emilia Romagna Affiliazione e Tesseramenti Giustizia Sportiva Opportunità di lavoro Fotogallery Contatti CAE FISI Leggi tutto Vuoi diventare assistente bagnante? Leggi tutto Vuoi diventare istruttore di nuoto? Leggi tutto Vuoi diventare giudice? Leggi tutto CONVEGNO TECNICI BOLOGNA 24 gennaio 2027 Comunicati 23/12/2026 - SINCRO 3° CAMPIONATO REGIONALE FORLI' 10.01.2027 23/12/2026 - MASTER Regolamento Camp.Regionali Master 2027 22/12/2026 - NUOTO Auguri di Buon Natale! 21/12/2026 - NUOTO Risultati Coppa Brema 2026 16/12/2026 - Istruttori e allenatori CORSO ISTRUTTORE RIMINI-RICCIONE NUOTO Leggi tutto 16/12/2026 Risultati Coppa di Natale 13 dicembre 2026 Carpi Leggi tutto 27/10/2026 Costanza Cocconcelli Dottoressa in Scienze Politiche, Sociali e Internazionali Leggi tutto 20/10/2026 Festa delle Societa' 2025-2026 SINCRO Leggi tutto 14/09/2026 COLLEGIALE ES.B 2026 Leggi tutto 08/09/2025 Collegiale Es.B 2025 Leggi tutto 28/07/2025 Emilia-Romagna protagonista ai Cam",
+      "notes": "Nessuna tabella HTML statica rilevata: i risultati potrebbero essere caricati dopo la richiesta del browser."
+    }
+  ]
 }
